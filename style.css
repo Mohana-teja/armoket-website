@@ -1,0 +1,316 @@
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+
+/* BODY */
+
+body{
+background:linear-gradient(120deg,#eef2ff,#f9fbff);
+color:#333;
+line-height:1.6;
+}
+
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+box-shadow:0 4px 15px rgba(0,0,0,0.08);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+/* LOGO IMAGE */
+
+.logo img{
+height:45px;
+}
+
+
+/* NAVIGATION */
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff6b00;
+}
+
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#4e73ff,#8a2be2,#ff6b6b);
+color:white;
+padding:20px;
+animation:fadeIn 1.2s ease;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+max-width:600px;
+margin-bottom:30px;
+}
+
+.hero button{
+padding:14px 35px;
+border:none;
+background:#ff6b00;
+color:white;
+font-size:16px;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.hero button:hover{
+background:#ff8533;
+transform:scale(1.05);
+}
+
+
+/* SECTIONS */
+
+section{
+padding:90px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:34px;
+margin-bottom:40px;
+color:#333;
+}
+
+
+/* ABOUT */
+
+.about-section{
+background:#ffffff;
+}
+
+.about-text{
+max-width:800px;
+margin:auto;
+text-align:center;
+margin-bottom:40px;
+}
+
+.about-points{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.point{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.06);
+transition:0.3s;
+}
+
+.point:hover{
+transform:translateY(-6px);
+}
+
+
+/* SERVICES */
+
+.services-section{
+background:linear-gradient(120deg,#ffffff,#eef3ff);
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.service-card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.06);
+transition:0.3s;
+animation:fadeUp 0.8s ease;
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgba(0,0,0,0.1);
+}
+
+.service-card h3{
+margin-bottom:10px;
+}
+
+
+/* STATS */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+text-align:center;
+margin-top:60px;
+}
+
+.stat-box{
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.06);
+transition:0.3s;
+}
+
+.stat-box:hover{
+transform:translateY(-6px);
+}
+
+.stat{
+font-size:38px;
+font-weight:700;
+color:#4e73ff;
+margin-bottom:10px;
+}
+
+
+/* PROJECTS */
+
+.projects-section{
+background:#f4f7ff;
+}
+
+
+/* FOUNDER */
+
+.founder-section{
+background:white;
+text-align:center;
+}
+
+.founder-card{
+max-width:600px;
+margin:auto;
+background:#f9fbff;
+padding:40px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.06);
+}
+
+.founder-card a{
+color:#4e73ff;
+text-decoration:none;
+font-weight:500;
+}
+
+
+/* CONTACT */
+
+.contact-section{
+background:linear-gradient(120deg,#eef2ff,#ffffff);
+}
+
+form{
+max-width:600px;
+margin:auto;
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.06);
+}
+
+form input,
+form textarea{
+width:100%;
+padding:14px;
+margin:12px 0;
+border:1px solid #ddd;
+border-radius:6px;
+font-size:15px;
+}
+
+form textarea{
+height:120px;
+resize:none;
+}
+
+form button{
+padding:14px 30px;
+border:none;
+background:#ff6b00;
+color:white;
+font-size:16px;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+}
+
+form button:hover{
+background:#ff8533;
+transform:scale(1.05);
+}
+
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:50px;
+}
+
+
+/* ANIMATIONS */
+
+@keyframes fadeUp{
+0%{
+opacity:0;
+transform:translateY(40px);
+}
+100%{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes fadeIn{
+0%{
+opacity:0;
+}
+100%{
+opacity:1;
+}
+}
